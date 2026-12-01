@@ -4197,3 +4197,14 @@ https://github.com/splunk/security_content/blob/88d689fe8a055d8284337b9fad5d9152
 https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-reference?view=o365-worldwide#block-process-creations-originating-from-psexec-and-wmi-commands
 https://doublepulsar.com/kaseya-supply-chain-attack-delivers-mass-ransomware-event-to-us-companies-76e4ec6ec64b
 https://web.archive.org/web/20220830134315/https://content.fireeye.com/apt-41/rpt-apt41/
+https://www.mcafee.com/blogs/other-blogs/mcafee-labs/agent-teslas-unique-approach-vbs-and-steganography-for-delivery-and-intrusion/
+https://linux-audit.com/systemd/faq/what-is-the-difference-between-systemctl-disable-and-systemctl-mask/
+https://beierle.win/2024-12-20-Weaponizing-WDAC-Killing-the-Dreams-of-EDR/
+https://www.man7.org/linux/man-pages/man1/systemctl.1.html
+https://intel.thedfirreport.com/eventReports/view/70
+https://www.group-ib.com/blog/cve-2023-38831-winrar-zero-day/
+https://app.any.run/tasks/69c5abaa-92ad-45ba-8c53-c11e23e05d04/
+https://kubernetes.io/docs/reference/config-api/apiserver-audit.v1/
+https://web.archive.org/web/20170909091934/https://blog.binarydefense.com/reliably-detecting-pass-the-hash-through-event-log-analysis
+https://tria.ge/240521-ynezpagf56/behavioral1
+https://docs.oracle.com/cd/E19683-01/816-4883/6mb2joatd/index.html
